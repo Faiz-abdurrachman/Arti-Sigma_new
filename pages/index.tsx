@@ -243,7 +243,7 @@ export default function LandingPage() {
             <div key={p} className="rounded-lg border border-as-border p-4 flex items-center gap-3">
               <div className="h-10 w-10 rounded-full bg-as-highlight/30 flex items-center justify-center">🔷</div>
               <div>
-                <div className="font-semibold">{p}</div>
+                <div className="font-semi5bold">{p}</div>
                 <div className="text-sm text-as-muted">Core infrastructure to support creators and investors.</div>
               </div>
             </div>
